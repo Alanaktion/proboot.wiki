@@ -1,7 +1,7 @@
 Update the `version` in `package.json`, then:
 
 ```bash
-npm run fix
+npm run lint
 npm run scss
 git commit -a
 git tag v<version>
